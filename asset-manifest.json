@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jms-barber-shop/static/css/main.f15b7018.css",
+    "main.js": "/jms-barber-shop/static/js/main.fe8fd6d0.js",
+    "index.html": "/jms-barber-shop/index.html",
+    "main.f15b7018.css.map": "/jms-barber-shop/static/css/main.f15b7018.css.map",
+    "main.fe8fd6d0.js.map": "/jms-barber-shop/static/js/main.fe8fd6d0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f15b7018.css",
+    "static/js/main.fe8fd6d0.js"
+  ]
+}
